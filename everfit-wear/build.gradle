@@ -61,7 +61,7 @@ dependencies {
     implementation "androidx.wear.compose:compose-material:$wear_compose_version"
     implementation "androidx.wear.compose:compose-foundation:$wear_compose_version"
     implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.6.1'
-    implementation 'androidx.activity:activity-compose:1.7.2'
+    implementation 'androidx.activity:activity-compose:1.13.1'
     implementation "androidx.wear.tiles:tiles:$wear_tiles_version"
     implementation "androidx.wear.tiles:tiles-material:$wear_tiles_version"
     implementation "com.google.android.horologist:horologist-compose-tools:$horologist_version"
